@@ -18,8 +18,8 @@ Registrar, com evidências verificáveis, a execução do checklist de proprieda
 | Item do checklist | Status | Evidência |
 |---|---|---|
 | Nome e identidade do projeto | ✅ | `REINO DIGITAL`, `RNP` (Realm Network Protocol) — docs `00`, `02`, `README` |
-| Autor/contribuidores documentados | ✅ | Seção 3 deste documento (⚠ confirmar grafia e e-mail) |
-| Repositório privado | ✅ parcial | Repositório Git local inicializado em 01/10/2026 com commits datados — ⚠ **falta hospedagem remota privada** |
+| Autor/contribuidores documentados | ✅ | Seção 3 deste documento — nome e e-mail confirmados em 01/10/2026 |
+| Repositório privado | ✅ | Git local + repositório remoto privado no GitHub: `github.com/ebiossanto/REINO_DIGITAL` (01/10/2026) |
 | Versão congelada da documentação | ✅ | Seção 5 (manifesto SHA-256) + tags Git `v1.0-docs` e `v1.1-hardware` |
 | Cópia de segurança | ✅ | Seção 6 (ZIP de backup no Desktop) |
 | Hash dos documentos críticos | ✅ | Seção 5 — SHA-256 de todos os arquivos |
@@ -39,7 +39,9 @@ Registrar, com evidências verificáveis, a execução do checklist de proprieda
 | Nome do projeto | **REINO DIGITAL** |
 | Protocolo | **RNP — Realm Network Protocol** (v0.1) |
 | Nome comercial sugerido | REINO / REINO DIGITAL (⚠ registro de marca a verificar — seção 8) |
-| Autor | **Euzébio Soares** (identificação do ambiente de desenvolvimento — ⚠ confirmar nome completo e dados de contato) |
+| Autor | **Euzébio Soares dos Santos** |
+| E-mail de contato | euambiente@gmail.com |
+| GitHub | ebiossanto |
 | Contribuidores | Nenhum outro contribuidor registrado até esta versão |
 | Data de origem documentada | 01/10/2026 (primeira entrada do diário, doc 19) |
 | Natureza dos ativos | documentação técnica, especificação de protocolo, estratégia comercial; **ainda sem código** |
@@ -86,10 +88,10 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 | `14_TERM_SHEET_MODELO_VALVE.md` | `16b00dd97de5eab36e5b68ab7e3f2cc7e28a4095af98446604ebae3cef0947d7` |
 | `15_BRIEF_NAO_CONFIDENCIAL_VALVE.md` | `08cae5625c6a0defc9e4dcdde8886a802a6522451a02eef9a09c2a111b359ff7` |
 | `16_HARDWARE_PLATAFORMA_R1_v1.0.md` | `1d99e8c5ee31cf41bd5d041f293a7dce95865cf593e4f938ae4ebb612c71e697` |
-| `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | `7d2a73f6218daf5913b990436be8216e6690fecd3889aa918674166501211200` |
-| `19_DIARIO_DE_DESENVOLVIMENTO.md` | `3378f78034eca0abb8671eaf841fcb46fa2a22ca29a17f2244598daf91397504` |
+| `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | `a768e538f23a99ef27ca19f5d6a26d4f6de455af52927f8d77512a4346b7570b` |
+| `19_DIARIO_DE_DESENVOLVIMENTO.md` | `e9f119632df116ccc7a23de3e857270d335fe5a3b878a88bb6eb314e886e56bf` |
 | `ADENDO_HARDWARE_CONTINUIDADE.md` | `f48bcd9b1e5484bebce5c77c92ae29608de88257f38cff529d4c9e99c8429fde` |
-| `README.md` | `f917faa9c701a8f3f72a51622e05da806a90fcef552e692beb7737c53d14369c` |
+| `README.md` | `679765581efb518a89f2e8739e5c0224c5e568a97df6b0a8d84bab2ab9939329` |
 | `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` | `aea62eae3559953c5dc1f03afe452d09b79fb547c0d8677e57d93b8d7055286d` |
 
 ---
@@ -100,7 +102,7 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 |---|---|
 | Cópia de segurança | `C:\Users\Euzébio Soares\Desktop\REINO_DIGITAL_v1.0_BACKUP_2026-10-01.zip` (ZIP do pacote completo gerado em 01/10/2026) |
 | Repositório | Git local no diretório do pacote, inicializado em 01/10/2026, com commits datados e tags `v1.0-docs` e `v1.1-hardware` |
-| Pendência | Criar **repositório remoto privado** (GitHub/GitLab privado) e confirmar que nenhuma credencial/senha está versionada |
+| Repositório remoto | ✅ **github.com/ebiossanto/REINO_DIGITAL** (privado, 01/10/2026) — sem credenciais, senhas ou segredos versionados |
 | Pendência | Definir licença do próprio repositório (doc 11, seção 2.B — "licença claramente definida") |
 
 ---
@@ -147,7 +149,8 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 - [ ] **Consulta com especialista em PI** (patente, marca, registro de programa de computador)
 - [ ] **Busca profissional de anterioridade** (INPI/USPTO/EPO) com classes e termos técnicos
 - [ ] **Registro de marca** — verificar disponibilidade de `REINO DIGITAL` / `REINO`
-- [ ] **Repositório remoto privado** + definição de licença
+- [x] **Repositório remoto privado** — github.com/ebiossanto/REINO_DIGITAL
+- [ ] Definição de licença do repositório
 - [ ] **Confirmar autoria** (nome, e-mail) — seção 3
 - [ ] **Vídeo do protótipo** — após o marco M6
 - [ ] Decidir **momento de depósito** (provisional/prior art) antes da divulgação pública, se houver intenção de patentear

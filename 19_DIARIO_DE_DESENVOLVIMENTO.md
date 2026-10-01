@@ -71,7 +71,7 @@
 - Cópia de segurança do pacote;
 - `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` — deck de 10 slides com diagramas, para primeiro contato.
 
-**Observações:** itens dependentes de ação humana (vídeo de protótipo, busca de anterioridade profissional, consulta a especialista em PI, registro de marca, repositório remoto privado) permanecem abertos e estão listados no doc 18.
+**Observações:** itens dependentes de ação humana (vídeo de protótipo, busca de anterioridade profissional, consulta a especialista em PI, registro de marca) permanecem abertos e estão listados no doc 18.
 
 ---
 
@@ -91,6 +91,22 @@
 - consolidação de todos os documentos na pasta `REINO` da Área de Trabalho.
 
 **Observações:** o experimento prioritário passa a ser `PRESENÇA → DESCOBERTA → AUTORIZAÇÃO → CANAL RÁPIDO → GAMEPLAY` (adendo, seção final).
+
+---
+
+## 2026-10-01 — Sessão 6: identidade do autor e repositório no GitHub
+
+**Contexto:** confirmação dos dados do autor e publicação do pacote em repositório remoto privado.
+
+**Entregáveis:**
+
+- identidade registrada nos documentos: **Euzébio Soares dos Santos** (euambiente@gmail.com, GitHub `ebiossanto`);
+- configuração de `user.name`/`user.email` no repositório Git local;
+- repositório privado criado: **https://github.com/ebiossanto/REINO_DIGITAL**;
+- checklist de PI do doc 18 atualizado (item "repositório privado" concluído);
+- manifesto SHA-256 recalculado e novo commit enviado ao repositório remoto.
+
+**Observações:** permanecem pendentes os itens de ação humana do doc 18, seção 8 (especialista de PI, busca profissional de anterioridade, registro de marca, licença do repositório, vídeo do protótipo).
 
 ---
 

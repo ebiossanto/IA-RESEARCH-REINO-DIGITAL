@@ -149,8 +149,8 @@
 **D. Checklist pré-primeiro-contato (doc 11, seção 4)**
 
 - [x] Nome e identidade do projeto formalizados — `REINO DIGITAL` / `RNP` (docs 00 e README)
-- [x] Autor/contribuidores documentados — doc 18, seção 3 (⚠ confirmar nome e e-mail)
-- [x] Repositório privado criado — Git local com commits datados (⚠ repositório remoto privado ainda pendente)
+- [x] Autor/contribuidores documentados — doc 18, seção 3 (Euzébio Soares dos Santos — euambiente@gmail.com)
+- [x] Repositório privado criado — Git local + repositório remoto privado `github.com/ebiossanto/REINO_DIGITAL`
 - [x] Versão congelada da documentação + cópia de segurança — doc 18 + backup ZIP
 - [x] Hash dos documentos críticos — doc 18, seção 5
 - [x] Diário de desenvolvimento iniciado — doc 19
