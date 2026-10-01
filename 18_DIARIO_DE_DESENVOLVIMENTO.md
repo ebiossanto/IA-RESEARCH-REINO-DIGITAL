@@ -1,0 +1,78 @@
+# REINO DIGITAL — Diário de Desenvolvimento
+
+**Propósito:** registrar datas e fatos de desenvolvimento como evidência de autoria e anterioridade (item do checklist do doc `11_PI_E_PROTECAO_NEGOCIACAO_v1.0.md`, seção 4).
+
+**Formato:** entradas em ordem cronológica, mais recente no final. Cada entrada registra: data, o que foi feito, entregáveis e observações.
+
+---
+
+## 2026-10-01 — Sessão 1: criação do pacote de continuidade v1.0
+
+**Contexto:** formalização inicial da ideia para torná-la suficientemente específica para iniciar implementação.
+
+**Entregáveis:**
+
+- `README.md` — índice e princípios do pacote;
+- `00_CONTINUIDADE_MESTRA.md` — visão, requisitos R1–R10, arquitetura, modelo matemático, estratégia P0–C1;
+- `01_ESPECIFICACAO_TECNICA_v1.0.md` — componentes C01–C11, ciclo de vida, regras de autoridade, falhas;
+- `02_RNP_v0.1_PROTOCOLO.md` — Realm Network Protocol v0.1;
+- `03_CRIPTOGRAFIA_SEGURANCA_v1.0.md` — identidade, capabilities, modelo de ameaças;
+- `04_MALHA_TERRITORIAL_v1.0.md` — nós, zonas, descoberta, roteamento;
+- `05_HARDWARE_MVP_v1.0.md` — BOM (CM5), SO, requisitos;
+- `06_ROADMAP_TESTES_v1.0.md` — 11 sprints, testes T01–T10;
+- `07_MODELOS_DE_DADOS_E_APIS.md` — manifestos, APIs, tabelas.
+
+**Observações:** status declarado como DRAFT DE ENGENHARIA; arquitetura congelada para P0.
+
+---
+
+## 2026-10-01 — Sessão 2: adendo v1.1 (Estratégia Valve + LoRa)
+
+**Contexto:** definição da direção comercial (Valve como parceiro-alvo prioritário) e da nova decisão arquitetural de rádio de baixa taxa.
+
+**Entregáveis:**
+
+- `08_ESTRATEGIA_VALVE_LICENCIAMENTO_ROYALTIES_v1.0.md` — estratégia comercial, pedidos A–D, royalties;
+- `09_RNP_LORA_PROFILE_v0.1.md` — perfis RNP-LW e RNP-LR-P2P, correção LoRa × LoRaWAN;
+- `10_DOSSIE_EXECUTIVO_VALVE_v1.0.md` — dossiê não confidencial;
+- `11_PI_E_PROTECAO_NEGOCIACAO_v1.0.md` — PI, classes de divulgação, checklist;
+- `12_PITCH_VALVE_20_MINUTOS.md` — roteiro de 20 slides;
+- `13_PLANO_MVP_IMPLEMENTACAO_v1.1.md` — marcos M0–M6;
+- `14_TERM_SHEET_MODELO_VALVE.md` — modelo de term sheet;
+- `15_BRIEF_NAO_CONFIDENCIAL_VALVE.md` — brief de primeira contato;
+- Adendos incorporados aos docs `00` (seção adendo v1.1), `05` (seção 11 — interface LoRa) e `02` (referência TLS/QUIC).
+
+**Observações:** tese comercial fixada como `PoC pago → licença estratégica → royalties`.
+
+---
+
+## 2026-10-01 — Sessão 3: organização do trabalho e mesclagem
+
+**Contexto:** necessidade de controlar o que já foi feito e o que falta para a apresentação.
+
+**Entregáveis:**
+
+- `16_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` — inventário de entregas e plano até a apresentação;
+- Mesclagem do pacote `REINO_DIGITAL_v1.0_DOCUMENTOS (1).zip` (docs 08–15 + adendos) sem perda de conteúdo;
+- Atualização do índice em `README.md`.
+
+---
+
+## 2026-10-01 — Sessão 4: execução do checklist de PI e material de apresentação
+
+**Contexto:** execução prática do checklist da seção 4 do doc 11 e produção dos artefatos visuais para o primeiro contato.
+
+**Entregáveis:**
+
+- `17_PI_CHECKLIST_EVIDENCIAS_v1.0.md` — checklist executado com evidências;
+- `18_DIARIO_DE_DESENVOLVIMENTO.md` — este diário;
+- Manifesto de SHA-256 dos documentos congelados (registrado no doc 17);
+- Repositório Git local com commits datados;
+- Cópia de segurança do pacote;
+- `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` — deck de 10 slides com diagramas, para primeiro contato.
+
+**Observações:** itens dependentes de ação humana (vídeo de protótipo, busca de anterioridade profissional, consulta a especialista em PI, registro de marca, repositório remoto privado) permanecem abertos e estão listados no doc 17.
+
+---
+
+*Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório.*
