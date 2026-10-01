@@ -4,6 +4,8 @@
 **Data:** 01/10/2026  
 **Objetivo:** produzir demonstração técnica apresentável a parceiro estratégico
 
+> **Nota de continuidade (01/10/2026):** o hardware do laboratório passou a seguir `16_HARDWARE_PLATAFORMA_R1_v1.0.md` (REINO CORE R1 em x86-64 + Edge Node CM5 + LoRa Beacon), conforme `ADENDO_HARDWARE_CONTINUIDADE.md`. A seção 5 abaixo remete ao documento 05, que permanece como referência do Edge Node/P0.
+
 ## 1. Regra fundamental
 
 Não começar pelo console comercial.

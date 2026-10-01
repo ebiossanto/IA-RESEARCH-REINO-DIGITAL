@@ -337,6 +337,8 @@ As primitivas acima são padrões/documentadas pelo IETF; ver referências no RE
 
 ## 13. Requisitos do primeiro laboratório
 
+> **Nota de continuidade (01/10/2026):** a lista de laboratório foi sucedida pela referência R1 de `16_HARDWARE_PLATAFORMA_R1_v1.0.md`, seção 52 (REINO CORE + PC de desenvolvimento + Edge Node + LoRa Beacon + switch 2.5 GbE + roteador + controle + instrumentos), conforme `ADENDO_HARDWARE_CONTINUIDADE.md`. A lista abaixo permanece para o perfil P0 em CM5.
+
 - 2 computadores ou CM5;
 - 2 controladores;
 - 1 roteador Wi‑Fi;

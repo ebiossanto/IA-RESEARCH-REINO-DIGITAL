@@ -11,17 +11,19 @@
 
 | Item | Estado |
 |---|---|
-| Fase atual | Especificação v1.0 + pacote comercial/Valve (adendo v1.1) |
-| Documentos produzidos | 16 + README |
+| Fase atual | Especificação v1.0 + pacote comercial/Valve (adendo v1.1) + especificação de hardware R1 |
+| Documentos produzidos | 21 + README |
 | Eixo técnico | ✅ Concluído (arquitetura, RNP, segurança, malha, hardware, roadmap, dados) |
+| Eixo hardware (R1) | ✅ Especificação profunda `16_HARDWARE_PLATAFORMA_R1` (REINO CORE, Core→Edge→Beacon) + adendo |
 | Eixo comercial/Valve | ✅ Estratégia, dossiê, pitch, term sheet e brief escritos |
 | Eixo LoRa | ✅ Perfil RNP-LoRa especificado e adendos incorporados |
 | Código implementado | ❌ Nenhum (Sprint 0 / M0 ainda não iniciados) |
-| Protótipo físico | ❌ Nenhum (BOM definida, compra pendente) |
-| Material visual (slides/diagramas) | ❌ Parcial — roteiros de texto existem, artefatos visuais não |
+| Protótipo físico | ❌ Nenhum (BOM do R1 definida, compra pendente) |
+| Material visual (slides/diagramas) | ✅ Deck de 10 slides com diagramas; ⏳ pendem mockups de tela e vídeo |
+| Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca, repositório remoto) |
 | Canal de acesso à Valve | ❌ Não definido (o doc 08 exige introdução profissional) |
 
-**Resumo:** o pensamento — técnico e comercial — está feito. O que falta é **empacotar para entrega** (visual, revisão, checklist de PI) e **provar com código** (protótipo/demonstração).
+**Resumo:** o pensamento — técnico, de hardware e comercial — está feito, e o material de primeira entrega (brief, dossiê, deck, checklist de PI) está pronto. O que falta é **definir o canal de acesso à Valve**, **provar com código** (M0–M6) e **montar o laboratório R1**.
 
 ---
 
@@ -38,10 +40,12 @@
 | 02 | `02_RNP_v0.1_PROTOCOLO.md` | Realm Network Protocol: envelope, 24 mensagens, handshake, anti-replay, erros | ✅ Concluído |
 | 03 | `03_CRIPTOGRAFIA_SEGURANCA_v1.0.md` | Hierarquia de identidades, capabilities, revogação, modelo de ameaças (A–E) | ✅ Concluído |
 | 04 | `04_MALHA_TERRITORIAL_v1.0.md` | Papéis de nó, descoberta D0–D2, zonas, métrica de rota, experimento P1 | ✅ Concluído |
-| 05 | `05_HARDWARE_MVP_v1.0.md` | BOM do nó (CM5 8 GB), SO, appliance, térmica/energia + **seção 11: interface LoRa** | ✅ Concluído |
+| 05 | `05_HARDWARE_MVP_v1.0.md` | BOM do nó (CM5 8 GB), SO, appliance, térmica/energia + **seção 11: interface LoRa** — com nota apontando ao doc 16 | ✅ Concluído |
 | 06 | `06_ROADMAP_TESTES_v1.0.md` | 11 sprints, testes T01–T10, metas de desempenho, critérios de pronto P0/P1 | ✅ Concluído |
 | 07 | `07_MODELOS_DE_DADOS_E_APIS.md` | Manifestos, Capability API, tabelas SQLite, auditoria | ✅ Concluído |
 | 09 | `09_RNP_LORA_PROFILE_v0.1.md` | Correção LoRa × LoRaWAN, perfis RNP-LW e RNP-LR-P2P, beacon, privacidade, regulatório BR | ✅ Concluído |
+| 16 | `16_HARDWARE_PLATAFORMA_R1_v1.0.md` | **Referência de engenharia do aparelho físico:** REINO CORE, R1 x86-64 (Ryzen 7 8700G, 32 GB DDR5, NVMe duplo, TPM 2.0, 2.5 GbE, Wi-Fi 6E, LoRa), família Core→Edge→Beacon, 59 seções | ✅ Concluído |
+| — | `ADENDO_HARDWARE_CONTINUIDADE.md` | Decisões consolidadas de hardware + experimento prioritário (presença → gameplay) | ✅ Concluído |
 
 #### Eixo comercial / Valve
 
@@ -60,10 +64,12 @@
 
 | # | Documento | O que ele entrega | Situação |
 |---|---|---|---|
-| 16 | `16_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | Controle de trabalho: feitos, pendências e plano até a apresentação | ✅ Concluído |
-| 17 | `17_PI_CHECKLIST_EVIDENCIAS_v1.0.md` | Checklist de PI executado: hashes SHA-256, backup, repositório, busca preliminar de anterioridade | ✅ Concluído |
-| 18 | `18_DIARIO_DE_DESENVOLVIMENTO.md` | Diário de desenvolvimento (evidência de autoria e datas) | ✅ Concluído |
+| 17 | `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | Controle de trabalho: feitos, pendências e plano até a apresentação | ✅ Concluído |
+| 18 | `18_PI_CHECKLIST_EVIDENCIAS_v1.0.md` | Checklist de PI executado: hashes SHA-256, backup, repositório, busca preliminar de anterioridade | ✅ Concluído |
+| 19 | `19_DIARIO_DE_DESENVOLVIMENTO.md` | Diário de desenvolvimento (evidência de autoria e datas) | ✅ Concluído |
 | — | `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` | Deck de primeiro contato: 10 slides 16:9 com diagramas renderizados (docs 08/10/12/15) | ✅ Concluído |
+
+> **Nota de numeração:** o doc 16 é o de hardware (referência externa incorporada pelo adendo); os documentos de controle ocupam 17–19 desde a integração de 01/10/2026.
 
 ### 2.2 Conquistas de engenharia (já resolvidas)
 
@@ -81,6 +87,13 @@
 - [x] Roadmap de 11 sprints + 10 testes críticos + metas de desempenho
 - [x] Modelos de dados (5 manifestos) e 9 tabelas SQLite
 - [x] Auditoria com 9 eventos administrativos
+- [x] **Especificação profunda de hardware R1** (doc 16, 59 seções): REINO CORE x86-64 (Ryzen 7 8700G, 32 GB DDR5, NVMe duplo separando sistema × Reino, TPM 2.0, 2.5 GbE, Wi-Fi 6E, LoRa, Mini-ITX)
+- [x] **Família de nós** `Core → Edge → Beacon` e evolução `R0 → R1 → R1-E → C1 → C2`
+- [x] **Identidades desacopladas:** `Device_ID ≠ Realm_ID ≠ Owner_ID ≠ Player_ID` + migração/backup do Reino entre aparelhos
+- [x] **Modelo de persistência** log + checkpoint (journal → snapshot) com WAL e recuperação
+- [x] **Plano lógico de comunicações** G/C/P/B/D e canal duplo (presença LoRa + gameplay banda larga)
+- [x] **Modo simulador** de múltiplos nós virtuais (`SIM_MODE`) num único R1
+- [x] **16 critérios de aceitação do hardware R1** e 8 questões em aberto (Q1–Q8)
 
 ### 2.3 Conquistas comerciais/estratégicas (já resolvidas — novas)
 
@@ -130,18 +143,18 @@
 
 - [ ] Conferir se o adendo v1.1 do doc 00 está refletido em todos os documentos afetados
 - [ ] Revisar que nenhum documento da classe "não confidencial" (10, 12, 15) vaza detalhes da classe "restrito/confidencial" (doc 11)
-- [ ] Revisão ortográfica e de datas de todo o pacote (18 documentos)
-- [x] Gerar versão congelada com hash (checklist do doc 11, seção 4) — manifesto SHA-256 no doc 17
+- [ ] Revisão ortográfica e de datas de todo o pacote (21 documentos + README)
+- [x] Gerar versão congelada com hash (checklist do doc 11, seção 4) — manifesto SHA-256 no doc 18
 
 **D. Checklist pré-primeiro-contato (doc 11, seção 4)**
 
 - [x] Nome e identidade do projeto formalizados — `REINO DIGITAL` / `RNP` (docs 00 e README)
-- [x] Autor/contribuidores documentados — doc 17, seção 3 (⚠ confirmar nome e e-mail)
+- [x] Autor/contribuidores documentados — doc 18, seção 3 (⚠ confirmar nome e e-mail)
 - [x] Repositório privado criado — Git local com commits datados (⚠ repositório remoto privado ainda pendente)
-- [x] Versão congelada da documentação + cópia de segurança — doc 17 + backup ZIP
-- [x] Hash dos documentos críticos — doc 17, seção 5
-- [x] Diário de desenvolvimento iniciado — doc 18
-- [x] Busca preliminar de anterioridade — doc 17, seção 6
+- [x] Versão congelada da documentação + cópia de segurança — doc 18 + backup ZIP
+- [x] Hash dos documentos críticos — doc 18, seção 5
+- [x] Diário de desenvolvimento iniciado — doc 19
+- [x] Busca preliminar de anterioridade — doc 18, seção 6
 - [ ] Consulta com especialista em PI — **ação humana pendente**
 - [ ] Vídeo do protótipo — depende do marco M6
 
@@ -172,7 +185,7 @@ Sequência nos docs `06` e `13` (Sprints 0–4 / M0–M6):
 - [ ] **M4 — LoRa:** beacon territorial, recepção por outro nó, evento de presença, zero gameplay pelo LoRa
 - [ ] **M5 — Nó territorial:** terceiro aparelho, ZoneID, entrada/saída de zona, fallback IP
 - [ ] **M6 — Demonstração:** fluxo completo `ligar → Reino → detectar → autorizar → jogar → nó LoRa → zona`
-- [ ] Comprar/montar o laboratório (doc 00, seção 13: 2 CM5, 2 controles, roteador, monitor + **módulo LoRa**)
+- [ ] Comprar/montar o laboratório conforme `16_HARDWARE_PLATAFORMA_R1`, seção 52: 1× REINO CORE R1, 1× PC de desenvolvimento, 1× Edge Node (CM5), 1× LoRa Beacon, switch 2.5 GbE, roteador Wi‑Fi, controle Bluetooth, instrumentos de medição — orçar e comparar com a lista antiga (doc 00, seção 13)
 - [ ] Verificar requisitos regulatórios de RF para o Brasil (doc 09, seção 7)
 - [ ] Testes de interoperabilidade e revisão criptográfica do RNP (doc 02, seção 19)
 

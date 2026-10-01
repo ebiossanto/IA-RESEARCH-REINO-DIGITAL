@@ -20,10 +20,10 @@ Registrar, com evidências verificáveis, a execução do checklist de proprieda
 | Nome e identidade do projeto | ✅ | `REINO DIGITAL`, `RNP` (Realm Network Protocol) — docs `00`, `02`, `README` |
 | Autor/contribuidores documentados | ✅ | Seção 3 deste documento (⚠ confirmar grafia e e-mail) |
 | Repositório privado | ✅ parcial | Repositório Git local inicializado em 01/10/2026 com commits datados — ⚠ **falta hospedagem remota privada** |
-| Versão congelada da documentação | ✅ | Seção 5 (manifesto SHA-256) + tag Git `v1.0-docs` |
+| Versão congelada da documentação | ✅ | Seção 5 (manifesto SHA-256) + tags Git `v1.0-docs` e `v1.1-hardware` |
 | Cópia de segurança | ✅ | Seção 6 (ZIP de backup no Desktop) |
 | Hash dos documentos críticos | ✅ | Seção 5 — SHA-256 de todos os arquivos |
-| Diário de desenvolvimento | ✅ | `18_DIARIO_DE_DESENVOLVIMENTO.md` |
+| Diário de desenvolvimento | ✅ | `19_DIARIO_DE_DESENVOLVIMENTO.md` |
 | Vídeo do protótipo | ⏳ | Não existe — depende do marco M6 (doc 13) |
 | Busca preliminar de anterioridade | ✅ | Seção 7 — varredura preliminar, conclusões e limites |
 | Consulta com especialista em PI | ⏳ | **Ação humana pendente** — ver seção 8 |
@@ -41,7 +41,7 @@ Registrar, com evidências verificáveis, a execução do checklist de proprieda
 | Nome comercial sugerido | REINO / REINO DIGITAL (⚠ registro de marca a verificar — seção 8) |
 | Autor | **Euzébio Soares** (identificação do ambiente de desenvolvimento — ⚠ confirmar nome completo e dados de contato) |
 | Contribuidores | Nenhum outro contribuidor registrado até esta versão |
-| Data de origem documentada | 01/10/2026 (primeira entrada do diário, doc 18) |
+| Data de origem documentada | 01/10/2026 (primeira entrada do diário, doc 19) |
 | Natureza dos ativos | documentação técnica, especificação de protocolo, estratégia comercial; **ainda sem código** |
 
 ---
@@ -69,12 +69,12 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 
 | Arquivo | SHA-256 |
 |---|---|
-| `00_CONTINUIDADE_MESTRA.md` | `f6c39e373442bc1197730fe45f0ad03d35a152f0ef871dead4197ef43e5e5f0f` |
+| `00_CONTINUIDADE_MESTRA.md` | `6120fc8ed50dd0654af161c3ae20566b583dff8d081e776d53027dc4e529c319` |
 | `01_ESPECIFICACAO_TECNICA_v1.0.md` | `f6b8b85f8fc863ed566745a211e14f811fa1c2c609592cf5716817b73038775a` |
 | `02_RNP_v0.1_PROTOCOLO.md` | `df461f1bfec235a42468b59646be1cd24cb66da812ff4f1c991ecc5b5621e0f3` |
 | `03_CRIPTOGRAFIA_SEGURANCA_v1.0.md` | `fabe6f0d7da2d29f64e49c00bccbce6fed8be18dbbb54f829d4f2c3d33708793` |
 | `04_MALHA_TERRITORIAL_v1.0.md` | `34820a830718b9d9c3948438f40ec502097dca05fd1c97918df0e5f4280aadeb` |
-| `05_HARDWARE_MVP_v1.0.md` | `9c4fe27b28c10458f8bf995612451b95369a25c0eb146d48d8d3c7a8a69afbf1` |
+| `05_HARDWARE_MVP_v1.0.md` | `d4d8212f41f6fe30b5e66ff59c117608876cba1c970d9aab8dd497fd3db2b5f7` |
 | `06_ROADMAP_TESTES_v1.0.md` | `27af4d9d7ef3345c1d5b9c95195eb439be66ca490e10d055dd698d7a04b626bc` |
 | `07_MODELOS_DE_DADOS_E_APIS.md` | `8f004dbdaca071e6d27a46995d78b4b17d86842f3f6ef1d8c1c5f19ae845687b` |
 | `08_ESTRATEGIA_VALVE_LICENCIAMENTO_ROYALTIES_v1.0.md` | `e4467d3ee31f50f1f8a0a7d2bd0815f0ed55b7d7d0d9537a2a23bd14bc3c85f6` |
@@ -82,13 +82,15 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 | `10_DOSSIE_EXECUTIVO_VALVE_v1.0.md` | `ea4b9824247e010cf642cec753363b38aa351676866a4c34b810424d2ad4a9a0` |
 | `11_PI_E_PROTECAO_NEGOCIACAO_v1.0.md` | `08c1ef02b7e9b6530328ca72bb66bb7be0c02311a7c83a186c7850a1ea392708` |
 | `12_PITCH_VALVE_20_MINUTOS.md` | `b4a8935d51da8d9015d91168c3f48646a175837142e3fd4e0c161cc658fd8f3f` |
-| `13_PLANO_MVP_IMPLEMENTACAO_v1.1.md` | `f344fa64833a9ce201bff23deeecb5cffc6a7a35d2024326945da3a7479691ff` |
+| `13_PLANO_MVP_IMPLEMENTACAO_v1.1.md` | `a946451e75477cb26bd53c9e5f8c6201511ab9754940ad5d1c7f8b5ff8f694f0` |
 | `14_TERM_SHEET_MODELO_VALVE.md` | `16b00dd97de5eab36e5b68ab7e3f2cc7e28a4095af98446604ebae3cef0947d7` |
 | `15_BRIEF_NAO_CONFIDENCIAL_VALVE.md` | `08cae5625c6a0defc9e4dcdde8886a802a6522451a02eef9a09c2a111b359ff7` |
-| `16_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | `dc549c2aaeb42f218c73a63ed466dc64f2e0495970e128b40f6e60c15582b9d6` |
-| `18_DIARIO_DE_DESENVOLVIMENTO.md` | `46cfbb2f5942ab08e15678f4de3fee61b886d09f26887b4047442b5c3f20469e` |
-| `README.md` | `fcfab88031038eda374cc08bee8f4bd39f617a1ee871074407e28f18194566ab` |
-| `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` | `4e3965e11d75c99ae4be3c1701bc54ed83fd215c69be2e0c1b393c0248871829` |
+| `16_HARDWARE_PLATAFORMA_R1_v1.0.md` | `1d99e8c5ee31cf41bd5d041f293a7dce95865cf593e4f938ae4ebb612c71e697` |
+| `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | `7d2a73f6218daf5913b990436be8216e6690fecd3889aa918674166501211200` |
+| `19_DIARIO_DE_DESENVOLVIMENTO.md` | `3378f78034eca0abb8671eaf841fcb46fa2a22ca29a17f2244598daf91397504` |
+| `ADENDO_HARDWARE_CONTINUIDADE.md` | `f48bcd9b1e5484bebce5c77c92ae29608de88257f38cff529d4c9e99c8429fde` |
+| `README.md` | `f917faa9c701a8f3f72a51622e05da806a90fcef552e692beb7737c53d14369c` |
+| `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` | `aea62eae3559953c5dc1f03afe452d09b79fb547c0d8677e57d93b8d7055286d` |
 
 ---
 
@@ -97,7 +99,7 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 | Item | Detalhe |
 |---|---|
 | Cópia de segurança | `C:\Users\Euzébio Soares\Desktop\REINO_DIGITAL_v1.0_BACKUP_2026-10-01.zip` (ZIP do pacote completo gerado em 01/10/2026) |
-| Repositório | Git local no diretório do pacote, inicializado em 01/10/2026, com commits datados e tag `v1.0-docs` |
+| Repositório | Git local no diretório do pacote, inicializado em 01/10/2026, com commits datados e tags `v1.0-docs` e `v1.1-hardware` |
 | Pendência | Criar **repositório remoto privado** (GitHub/GitLab privado) e confirmar que nenhuma credencial/senha está versionada |
 | Pendência | Definir licença do próprio repositório (doc 11, seção 2.B — "licença claramente definida") |
 

@@ -1,5 +1,7 @@
 # REINO DIGITAL — Hardware MVP v1.0
 
+> **Nota de continuidade (01/10/2026):** a referência de engenharia para o aparelho físico passou a ser `16_HARDWARE_PLATAFORMA_R1_v1.0.md` (REINO CORE, plataforma R1 x86-64, família Core → Edge → Beacon), conforme `ADENDO_HARDWARE_CONTINUIDADE.md`. Este documento permanece como especificação do **nó de protótipo P0 em Raspberry Pi CM5** (hoje com papel de Edge Node).
+
 ## 1. Estratégia
 
 Não fabricar hardware proprietário no início.

@@ -75,9 +75,11 @@ A abordagem para a Valve passa a priorizar:
 com aquisição ou desenvolvimento conjunto como alternativas, e investimento apenas como opção de startup.
 15. `14_TERM_SHEET_MODELO_VALVE.md` — roteiro de termos comerciais para licença, royalties, PoC, aquisição ou investimento.
 16. `15_BRIEF_NAO_CONFIDENCIAL_VALVE.md` — texto-base para o primeiro contato, sem revelar detalhes sensíveis.
-17. `16_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` — controle de trabalho: o que já foi feito, o que falta e o plano até a apresentação.
-18. `17_PI_CHECKLIST_EVIDENCIAS_v1.0.md` — checklist de propriedade intelectual executado, com hashes, cópia de segurança e busca preliminar de anterioridade.
-19. `18_DIARIO_DE_DESENVOLVIMENTO.md` — diário de desenvolvimento como evidência de autoria e datas.
+17. `16_HARDWARE_PLATAFORMA_R1_v1.0.md` — especificação profunda do hardware Core/Edge/Beacon; referência de engenharia do aparelho físico (REINO CORE, R1).
+18. `ADENDO_HARDWARE_CONTINUIDADE.md` — decisões consolidadas de hardware e experimento prioritário.
+19. `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` — controle de trabalho: o que já foi feito, o que falta e o plano até a apresentação.
+20. `18_PI_CHECKLIST_EVIDENCIAS_v1.0.md` — checklist de propriedade intelectual executado, com hashes, cópia de segurança e busca preliminar de anterioridade.
+21. `19_DIARIO_DE_DESENVOLVIMENTO.md` — diário de desenvolvimento como evidência de autoria e datas.
 
 ## Material de apresentação
 

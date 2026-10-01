@@ -52,7 +52,7 @@
 
 **Entregáveis:**
 
-- `16_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` — inventário de entregas e plano até a apresentação;
+- `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` — inventário de entregas e plano até a apresentação;
 - Mesclagem do pacote `REINO_DIGITAL_v1.0_DOCUMENTOS (1).zip` (docs 08–15 + adendos) sem perda de conteúdo;
 - Atualização do índice em `README.md`.
 
@@ -64,15 +64,34 @@
 
 **Entregáveis:**
 
-- `17_PI_CHECKLIST_EVIDENCIAS_v1.0.md` — checklist executado com evidências;
-- `18_DIARIO_DE_DESENVOLVIMENTO.md` — este diário;
-- Manifesto de SHA-256 dos documentos congelados (registrado no doc 17);
+- `18_PI_CHECKLIST_EVIDENCIAS_v1.0.md` — checklist executado com evidências;
+- `19_DIARIO_DE_DESENVOLVIMENTO.md` — este diário;
+- Manifesto de SHA-256 dos documentos congelados (registrado no doc 18);
 - Repositório Git local com commits datados;
 - Cópia de segurança do pacote;
 - `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` — deck de 10 slides com diagramas, para primeiro contato.
 
-**Observações:** itens dependentes de ação humana (vídeo de protótipo, busca de anterioridade profissional, consulta a especialista em PI, registro de marca, repositório remoto privado) permanecem abertos e estão listados no doc 17.
+**Observações:** itens dependentes de ação humana (vídeo de protótipo, busca de anterioridade profissional, consulta a especialista em PI, registro de marca, repositório remoto privado) permanecem abertos e estão listados no doc 18.
 
 ---
 
-*Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório.*
+## 2026-10-01 — Sessão 5: adendo de hardware e consolidação na pasta REINO
+
+**Contexto:** recebimento de `ADENDO_HARDWARE_CONTINUIDADE.md` e do pacote `REINO_DIGITAL_v1.0_HARDWARE_ATUALIZADO.zip`.
+
+**Entregáveis:**
+
+- incorporação do `16_HARDWARE_PLATAFORMA_R1_v1.0.md` (59 seções) como referência de engenharia do aparelho físico (REINO CORE, R1 x86-64, família Core → Edge → Beacon);
+- incorporação do `ADENDO_HARDWARE_CONTINUIDADE.md`;
+- renumeração dos documentos de controle: `16_ORGANIZACAO` → `17_ORGANIZACAO`, `17_PI_CHECKLIST` → `18_PI_CHECKLIST`, `18_DIARIO` → `19_DIARIO` (liberando o nº 16 para o hardware), com atualização de todas as referências cruzadas;
+- notas de continuidade nos docs `00` (laboratório), `05` (hardware MVP → Edge Node) e `13` (plano MVP → R1);
+- README, doc `17_ORGANIZACAO` e deck de 10 slides atualizados;
+- manifesto de hashes recalculado no doc `18_PI_CHECKLIST`;
+- novo commit Git com tag `v1.1-hardware`;
+- consolidação de todos os documentos na pasta `REINO` da Área de Trabalho.
+
+**Observações:** o experimento prioritário passa a ser `PRESENÇA → DESCOBERTA → AUTORIZAÇÃO → CANAL RÁPIDO → GAMEPLAY` (adendo, seção final).
+
+---
+
+*Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório R1.*
