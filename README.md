@@ -86,3 +86,4 @@ com aquisição ou desenvolvimento conjunto como alternativas, e investimento ap
 ## Material de apresentação
 
 - `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` — deck de primeiro contato (10 slides, 16:9, não confidencial) com diagramas renderizados, gerado a partir dos docs 08, 10, 12 e 15.
+- **Pacote não confidencial público (compartilhável por link):** https://github.com/ebiossanto/REINO_DIGITAL_BRIEF — contém brief (15), dossiê (10), pitch (12) e deck. Somente material da classe "não confidencial" (doc 11, seção 3); a documentação técnica completa permanece no repositório privado.

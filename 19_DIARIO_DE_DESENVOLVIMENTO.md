@@ -141,4 +141,20 @@
 
 ---
 
+## 2026-10-02 — Sessão 9: repositório público só com o pacote não confidencial
+
+**Contexto:** o convite ao contato da Valve exigia um link acessível sem login, mas o repositório completo é privado e contém material das classes restrito/confidencial. Solução: separar o pacote da classe "não confidencial" (doc 11, seção 3) num repositório público.
+
+**Entregáveis:**
+
+- nova pasta `REINO_DIGITAL_BRIEF/` dentro de `REINO/` (ignorada pelo Git do repositório principal via `.gitignore`);
+- pacote montado conforme doc 18, seção 4 — materiais da classe PÚBLICA: `15_BRIEF`, `10_DOSSIE`, `12_PITCH` e `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx`;
+- `README.md` dedicado ao pacote (classificação, conteúdo, escopo e contato);
+- repositório público criado e publicado: **https://github.com/ebiossanto/REINO_DIGITAL_BRIEF**;
+- registro no `README.md` principal e na situação geral do doc 17.
+
+**Observações:** o repositório principal permanece **privado**. Este é o link compartilhável para primeiro contato, sem exigir conta no GitHub nem convite.
+
+---
+
 *Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório R1.*

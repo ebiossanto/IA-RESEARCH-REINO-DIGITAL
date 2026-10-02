@@ -21,7 +21,7 @@
 | Protótipo físico | ❌ Nenhum (BOM do R1 definida, compra pendente) |
 | Material visual (slides/diagramas) | ✅ Deck de 10 slides com diagramas; ⏳ pendem mockups de tela e vídeo |
 | Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca) |
-| Repositório | ✅ `github.com/ebiossanto/REINO_DIGITAL` — **privado** (público brevemente em 02/10/2026, revertido no mesmo dia) |
+| Repositório | ✅ `REINO_DIGITAL` (**privado**, completo) + `REINO_DIGITAL_BRIEF` (**público**, pacote não confidencial: 10/12/15 + deck) |
 | Canal de acesso à Valve | ❌ Não definido (o doc 08 exige introdução profissional) |
 
 **Resumo:** o pensamento — técnico, de hardware e comercial — está feito, e o material de primeira entrega (brief, dossiê, deck, checklist de PI) está pronto. O que falta é **definir o canal de acesso à Valve**, **provar com código** (M0–M6) e **montar o laboratório R1**.
