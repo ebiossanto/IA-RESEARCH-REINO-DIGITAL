@@ -19,7 +19,7 @@ Registrar, com evidências verificáveis, a execução do checklist de proprieda
 |---|---|---|
 | Nome e identidade do projeto | ✅ | `REINO DIGITAL`, `RNP` (Realm Network Protocol) — docs `00`, `02`, `README` |
 | Autor/contribuidores documentados | ✅ | Seção 3 deste documento — nome e e-mail confirmados em 01/10/2026 |
-| Repositório privado | ✅ | Git local + repositório remoto privado no GitHub: `github.com/ebiossanto/REINO_DIGITAL` (01/10/2026) |
+| Repositório privado | ⚠️ com desvio | Git local + repositório remoto no GitHub: `github.com/ebiossanto/REINO_DIGITAL` — criado **privado** em 01/10/2026 e tornado **público** em 02/10/2026 a pedido do autor; sem credenciais, senhas ou segredos versionados |
 | Versão congelada da documentação | ✅ | Seção 5 (manifesto SHA-256) + tags Git `v1.0-docs` e `v1.1-hardware` |
 | Cópia de segurança | ✅ | Seção 6 (ZIP de backup no Desktop) |
 | Hash dos documentos críticos | ✅ | Seção 5 — SHA-256 de todos os arquivos |
@@ -88,10 +88,10 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 | `14_TERM_SHEET_MODELO_VALVE.md` | `16b00dd97de5eab36e5b68ab7e3f2cc7e28a4095af98446604ebae3cef0947d7` |
 | `15_BRIEF_NAO_CONFIDENCIAL_VALVE.md` | `08cae5625c6a0defc9e4dcdde8886a802a6522451a02eef9a09c2a111b359ff7` |
 | `16_HARDWARE_PLATAFORMA_R1_v1.0.md` | `1d99e8c5ee31cf41bd5d041f293a7dce95865cf593e4f938ae4ebb612c71e697` |
-| `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | `a768e538f23a99ef27ca19f5d6a26d4f6de455af52927f8d77512a4346b7570b` |
-| `19_DIARIO_DE_DESENVOLVIMENTO.md` | `e9f119632df116ccc7a23de3e857270d335fe5a3b878a88bb6eb314e886e56bf` |
+| `17_ORGANIZACAO_FEITOS_E_PENDENCIAS.md` | `ee2659c1ac524b8e245668a05507c46d2b96993f835944623a6bc702f2868f91` |
+| `19_DIARIO_DE_DESENVOLVIMENTO.md` | `81605b0241ef1ffefd61008f2af0c347e17015c3ac7261c633b6105aabb0caea` |
 | `ADENDO_HARDWARE_CONTINUIDADE.md` | `f48bcd9b1e5484bebce5c77c92ae29608de88257f38cff529d4c9e99c8429fde` |
-| `README.md` | `679765581efb518a89f2e8739e5c0224c5e568a97df6b0a8d84bab2ab9939329` |
+| `README.md` | `3cba89de152ccc00194f6ca19fe7ab095135e349e05a27e169c56ac9fa73276c` |
 | `REINO_DIGITAL_DECK_VALVE_10_SLIDES.pptx` | `aea62eae3559953c5dc1f03afe452d09b79fb547c0d8677e57d93b8d7055286d` |
 
 ---
@@ -102,7 +102,7 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 |---|---|
 | Cópia de segurança | `C:\Users\Euzébio Soares\Desktop\REINO_DIGITAL_v1.0_BACKUP_2026-10-01.zip` (ZIP do pacote completo gerado em 01/10/2026) |
 | Repositório | Git local no diretório do pacote, inicializado em 01/10/2026, com commits datados e tags `v1.0-docs` e `v1.1-hardware` |
-| Repositório remoto | ✅ **github.com/ebiossanto/REINO_DIGITAL** (privado, 01/10/2026) — sem credenciais, senhas ou segredos versionados |
+| Repositório remoto | ✅ **github.com/ebiossanto/REINO_DIGITAL** — criado privado em 01/10/2026, **público desde 02/10/2026** — sem credenciais, senhas ou segredos versionados |
 | Pendência | Definir licença do próprio repositório (doc 11, seção 2.B — "licença claramente definida") |
 
 ---
@@ -149,8 +149,9 @@ Gerado em 01/10/2026. Qualquer alteração posterior destes arquivos invalida o 
 - [ ] **Consulta com especialista em PI** (patente, marca, registro de programa de computador)
 - [ ] **Busca profissional de anterioridade** (INPI/USPTO/EPO) com classes e termos técnicos
 - [ ] **Registro de marca** — verificar disponibilidade de `REINO DIGITAL` / `REINO`
-- [x] **Repositório remoto privado** — github.com/ebiossanto/REINO_DIGITAL
+- [x] **Repositório remoto** — github.com/ebiossanto/REINO_DIGITAL (público desde 02/10/2026)
 - [ ] Definição de licença do repositório
+- [ ] **Revisar conteúdo restrito diante da visibilidade pública** — doc 11, seção 3 classifica o handshake RNP como "restrito" (docs 02 e 09); opções: mover para repositório privado separado, sanitizar ou retornar à visibilidade privada
 - [ ] **Confirmar autoria** (nome, e-mail) — seção 3
 - [ ] **Vídeo do protótipo** — após o marco M6
 - [ ] Decidir **momento de depósito** (provisional/prior art) antes da divulgação pública, se houver intenção de patentear

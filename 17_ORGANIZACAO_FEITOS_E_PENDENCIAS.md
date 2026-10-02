@@ -20,7 +20,8 @@
 | Código implementado | ❌ Nenhum (Sprint 0 / M0 ainda não iniciados) |
 | Protótipo físico | ❌ Nenhum (BOM do R1 definida, compra pendente) |
 | Material visual (slides/diagramas) | ✅ Deck de 10 slides com diagramas; ⏳ pendem mockups de tela e vídeo |
-| Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca, repositório remoto) |
+| Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca) |
+| Repositório | ✅ `github.com/ebiossanto/REINO_DIGITAL` — público desde 02/10/2026 |
 | Canal de acesso à Valve | ❌ Não definido (o doc 08 exige introdução profissional) |
 
 **Resumo:** o pensamento — técnico, de hardware e comercial — está feito, e o material de primeira entrega (brief, dossiê, deck, checklist de PI) está pronto. O que falta é **definir o canal de acesso à Valve**, **provar com código** (M0–M6) e **montar o laboratório R1**.
@@ -150,7 +151,7 @@
 
 - [x] Nome e identidade do projeto formalizados — `REINO DIGITAL` / `RNP` (docs 00 e README)
 - [x] Autor/contribuidores documentados — doc 18, seção 3 (Euzébio Soares dos Santos — euambiente@gmail.com)
-- [x] Repositório privado criado — Git local + repositório remoto privado `github.com/ebiossanto/REINO_DIGITAL`
+- [x] Repositório criado — Git local + repositório remoto `github.com/ebiossanto/REINO_DIGITAL` (público desde 02/10/2026)
 - [x] Versão congelada da documentação + cópia de segurança — doc 18 + backup ZIP
 - [x] Hash dos documentos críticos — doc 18, seção 5
 - [x] Diário de desenvolvimento iniciado — doc 19
@@ -196,12 +197,12 @@ Sequência nos docs `06` e `13` (Sprints 0–4 / M0–M6):
 | Etapa | Entrega | Depende de |
 |---|---|---|
 | 1 | Escolher o canal de acesso à Valve e o formato do primeiro contato | Decisão do responsável |
-| 2 | Checklist PI + repositório privado + versão congelada com hash (doc 11) | — (rodar em paralelo) |
+| 2 | Checklist PI + repositório + versão congelada com hash (doc 11) | — (rodar em paralelo) |
 | 3 | Deck de 10 slides + diagramas renderizados + mockups | Textos prontos (docs 10/12/15) ✅ |
 | 4 | Revisão de confidencialidade e revisão ortográfica do pacote | Etapa 3 |
 | 5 | Estimativa de custo e cronograma do PoC (para o Pedido A) | Doc 13 (M0–M6) ✅ |
 | 6 | Primeiro contato via introdução profissional + brief (doc 15) | Etapas 1–4 |
-| 7 | Iniciar M0 em paralelo (credibilidade + material de demonstração) | Repositório privado |
+| 7 | Iniciar M0 em paralelo (credibilidade + material de demonstração) | Repositório no GitHub |
 
 **Estimativa:** etapas 1–4 podem ser concluídas sem código. A etapa 7 fortalece muito a reunião de avaliação.
 

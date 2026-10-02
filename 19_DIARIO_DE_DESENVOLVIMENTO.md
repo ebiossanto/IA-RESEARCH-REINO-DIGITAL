@@ -110,4 +110,19 @@
 
 ---
 
+## 2026-10-02 — Sessão 7: repositório tornado público
+
+**Contexto:** decisão do autor de alterar a visibilidade do repositório de privada para pública.
+
+**Entregáveis:**
+
+- visibilidade alterada via GitHub CLI (`gh repo edit --visibility public`); repositório confirmado como **PUBLIC**: https://github.com/ebiossanto/REINO_DIGITAL;
+- referências de visibilidade atualizadas em `README.md`, `17_ORGANIZACAO` e `18_PI_CHECKLIST`;
+- item do checklist de PI marcado como **⚠️ com desvio** (doc 11 pede repositório privado — decisão contrária tomada pelo autor em 02/10/2026);
+- manifesto SHA-256 recalculado, commit enviado ao repositório remoto.
+
+**Observações:** com a visibilidade pública, todo o conteúdo dos documentos passa a ser acessível sem autenticação — inclusive o conteúdo classificado como **restrito** no doc 11, seção 3 (handshake RNP nos docs 02 e 09). Foi registrada pendência de revisão no doc 18, seção 8. Alternativas, se necessário: mover os docs restritos para repositório privado separado ou retornar à visibilidade privada.
+
+---
+
 *Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório R1.*
