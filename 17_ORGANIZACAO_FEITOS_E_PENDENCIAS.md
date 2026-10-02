@@ -21,7 +21,7 @@
 | Protótipo físico | ❌ Nenhum (BOM do R1 definida, compra pendente) |
 | Material visual (slides/diagramas) | ✅ Deck de 10 slides com diagramas; ⏳ pendem mockups de tela e vídeo |
 | Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca) |
-| Repositório | ✅ `github.com/ebiossanto/REINO_DIGITAL` — público desde 02/10/2026 |
+| Repositório | ✅ `github.com/ebiossanto/REINO_DIGITAL` — **privado** (público brevemente em 02/10/2026, revertido no mesmo dia) |
 | Canal de acesso à Valve | ❌ Não definido (o doc 08 exige introdução profissional) |
 
 **Resumo:** o pensamento — técnico, de hardware e comercial — está feito, e o material de primeira entrega (brief, dossiê, deck, checklist de PI) está pronto. O que falta é **definir o canal de acesso à Valve**, **provar com código** (M0–M6) e **montar o laboratório R1**.
@@ -151,7 +151,7 @@
 
 - [x] Nome e identidade do projeto formalizados — `REINO DIGITAL` / `RNP` (docs 00 e README)
 - [x] Autor/contribuidores documentados — doc 18, seção 3 (Euzébio Soares dos Santos — euambiente@gmail.com)
-- [x] Repositório criado — Git local + repositório remoto `github.com/ebiossanto/REINO_DIGITAL` (público desde 02/10/2026)
+- [x] Repositório criado — Git local + repositório remoto `github.com/ebiossanto/REINO_DIGITAL` (privado; público em 02/10/2026 por breve período, revertido no mesmo dia)
 - [x] Versão congelada da documentação + cópia de segurança — doc 18 + backup ZIP
 - [x] Hash dos documentos críticos — doc 18, seção 5
 - [x] Diário de desenvolvimento iniciado — doc 19

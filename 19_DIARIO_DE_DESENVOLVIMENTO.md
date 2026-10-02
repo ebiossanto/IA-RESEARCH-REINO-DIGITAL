@@ -125,4 +125,20 @@
 
 ---
 
+## 2026-10-02 — Sessão 8: repositório retornando à visibilidade privada
+
+**Contexto:** decisão do autor de reverter a publicação do repositório, no mesmo dia.
+
+**Entregáveis:**
+
+- visibilidade alterada de pública para privada via GitHub CLI (`gh repo edit --visibility private`); confirmado `visibility: PRIVATE`;
+- referências de visibilidade atualizadas em `README.md`, `17_ORGANIZACAO` e `18_PI_CHECKLIST`;
+- item do checklist de PI restaurado para ✅ (doc 11 atendido: repositório privado);
+- pendência "revisar conteúdo restrito" encerrada — docs 02/09 (handshake RNP) protegidos novamente;
+- manifesto SHA-256 recalculado, commit enviado ao repositório remoto.
+
+**Observações:** histórico de visibilidade registrado: **privado** (01/10) → **público** (02/10) → **privado** (02/10). A breve exposição pública foi revertida no mesmo dia e não gerou conteúdo sensível além dos documentos já versionados.
+
+---
+
 *Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório R1.*

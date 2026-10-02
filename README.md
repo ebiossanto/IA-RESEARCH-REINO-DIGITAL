@@ -4,7 +4,7 @@
 **Status:** DRAFT DE ENGENHARIA / BASE PARA PROTÓTIPO  
 **Projeto:** plataforma de mundos digitais pessoais com presença territorial por nós de rede  
 **Autor:** Euzébio Soares dos Santos — euambiente@gmail.com  
-**Repositório:** https://github.com/ebiossanto/REINO_DIGITAL (público desde 02/10/2026)
+**Repositório:** https://github.com/ebiossanto/REINO_DIGITAL (privado)
 
 ## Documentos
 
