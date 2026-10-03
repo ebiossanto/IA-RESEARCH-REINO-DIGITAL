@@ -17,7 +17,7 @@
 | Eixo hardware (R1) | ✅ Especificação profunda `16_HARDWARE_PLATAFORMA_R1` (REINO CORE, Core→Edge→Beacon) + adendo |
 | Eixo comercial/Valve | ✅ Estratégia, dossiê, pitch, term sheet e brief escritos |
 | Eixo LoRa | ✅ Perfil RNP-LoRa especificado e adendos incorporados |
-| Código implementado | ❌ Nenhum (Sprint 0 / M0 ainda não iniciados) |
+| Código implementado | ⚠ P0 UE 5.8 recebido (`20_UNREAL_P0/`, *source-complete*) — compilação e runbook pendentes; marcos oficiais M0–M6 ainda não iniciados |
 | Protótipo físico | ❌ Nenhum (BOM do R1 definida, compra pendente) |
 | Material visual (slides/diagramas) | ✅ Deck de 10 slides com diagramas; ⏳ pendem mockups de tela e vídeo |
 | Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca) |
@@ -95,6 +95,7 @@
 - [x] **Plano lógico de comunicações** G/C/P/B/D e canal duplo (presença LoRa + gameplay banda larga)
 - [x] **Modo simulador** de múltiplos nós virtuais (`SIM_MODE`) num único R1
 - [x] **16 critérios de aceitação do hardware R1** e 8 questões em aberto (Q1–Q8)
+- [x] **Protótipo P0 Unreal Engine 5.8** (`20_UNREAL_P0/`, 34 arquivos): Realm persistente acima do jogo, owner/visitor com capabilities escopadas, replicação autoritativa, snapshot `USaveGame`, journal append-only, scripts host/client e testes do núcleo independente com PASS
 
 ### 2.3 Conquistas comerciais/estratégicas (já resolvidas — novas)
 
@@ -176,6 +177,8 @@
 - [ ] Revisar validade das referências externas antes da entrega final
 
 ### 3.4 🟢 Prioridade posterior — Implementação (não bloqueia a apresentação, mas sustenta o pitch)
+
+- [ ] **P0 UE 5.8 — verificação local (imediato):** instalar a engine, compilar o módulo de `20_UNREAL_P0/`, executar o runbook completo (`P0_DEMO_RUNBOOK.md`: 2 clientes, convite, mutação, save/restart, journal) e registrar as evidências exigidas pelo pacote (versão UE, OS, hardware, config de build, resultado, hash do vídeo) — tag `P0-UE5.8-verified-YYYYMMDD` só após sucesso
 
 Sequência nos docs `06` e `13` (Sprints 0–4 / M0–M6):
 

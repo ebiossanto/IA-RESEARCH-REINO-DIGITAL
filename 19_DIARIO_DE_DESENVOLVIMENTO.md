@@ -157,4 +157,19 @@
 
 ---
 
-*Próxima entrada: criação do repositório de código (Sprint 0 / marco M0) e compra do hardware do laboratório R1.*
+## 2026-10-03 — Sessão 10: protótipo P0 (Unreal Engine 5.8) integrado
+
+**Contexto:** recebimento de `ReinoDigitalP0_Unreal5.8_P0.zip` — primeira camada de código executável do REINO.
+
+**Entregáveis:**
+
+- extração e integração em `20_UNREAL_P0/` seguindo a estrutura recomendada de `20_UNREAL_P0/Docs/INTEGRATE_INTO_REINO_DIGITAL.md`;
+- 34 arquivos: código C++ (Realm persistente, owner/visitor, capabilities escopadas, replicação autoritativa, `USaveGame`, journal), `Config/`, `Scripts/` host+client, `Tests/` do núcleo e 6 documentos de engenharia (release status, quickstart, runbook, prova, arquitetura, integração);
+- `README.md`, doc `17_ORGANIZACAO` (situação, feitos e pendências) e `.gitignore` (artefatos UE: Binaries/Intermediate/Saved/DDC) atualizados;
+- manifesto SHA-256 recalculado; commit enviado ao repositório privado.
+
+**Observações:** regra de status do próprio pacote — ***source-complete P0 ≠ UE-runtime-verified P0***: o módulo **nunca foi compilado** na engine (o ambiente de preparação não tinha UE). Os testes do núcleo independente constam como PASS (`REINO DIGITAL P0 core tests: PASS`). Próximo passo: instalação local da UE 5.8 (Epic Games Launcher — exige privilégios de administrador) e execução do runbook; a tag `P0-UE5.8-verified-YYYYMMDD` só pode ser criada após sucesso em máquina limpa.
+
+---
+
+*Próxima entrada: instalação da UE 5.8, compilação do P0 e execução do runbook (2 clientes, save/restart, journal).*

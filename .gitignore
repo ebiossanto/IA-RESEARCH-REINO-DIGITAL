@@ -1,1 +1,9 @@
 ﻿/REINO_DIGITAL_BRIEF/
+
+# Artefatos do Unreal Engine (20_UNREAL_P0)
+/20_UNREAL_P0/Binaries/
+/20_UNREAL_P0/Intermediate/
+/20_UNREAL_P0/Saved/
+/20_UNREAL_P0/DerivedDataCache/
+/20_UNREAL_P0/.vs/
+*.sln
