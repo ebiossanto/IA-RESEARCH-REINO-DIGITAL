@@ -21,7 +21,7 @@
 | Protótipo físico | ❌ Nenhum (BOM do R1 definida, compra pendente) |
 | Material visual (slides/diagramas) | ✅ Deck de 10 slides com diagramas; ⏳ pendem mockups de tela e vídeo |
 | Checklist de PI | ✅ Executado (doc 18) — pendem ações humanas (especialista, marca) |
-| Repositório | ✅ `REINO_DIGITAL` (**privado**, completo) + `REINO_DIGITAL_BRIEF` (**público**, pacote não confidencial: 10/12/15 + deck) |
+| Repositório | ✅ `REINO_DIGITAL` (**privado**, completo) + `REINO_DIGITAL_BRIEF` (**público**, pacote não confidencial: 10/12/15 + deck) + `REINO-Unreal` (**privado**, cópia revisada sem Valve + P0 + `CONTINUIDADE.md`) |
 | Canal de acesso à Valve | ❌ Não definido (o doc 08 exige introdução profissional) |
 
 **Resumo:** o pensamento — técnico, de hardware e comercial — está feito, e o material de primeira entrega (brief, dossiê, deck, checklist de PI) está pronto. O que falta é **definir o canal de acesso à Valve**, **provar com código** (M0–M6) e **montar o laboratório R1**.
@@ -178,7 +178,7 @@
 
 ### 3.4 🟢 Prioridade posterior — Implementação (não bloqueia a apresentação, mas sustenta o pitch)
 
-- [ ] **P0 UE 5.8 — verificação local (imediato):** instalar a engine, compilar o módulo de `20_UNREAL_P0/`, executar o runbook completo (`P0_DEMO_RUNBOOK.md`: 2 clientes, convite, mutação, save/restart, journal) e registrar as evidências exigidas pelo pacote (versão UE, OS, hardware, config de build, resultado, hash do vídeo) — tag `P0-UE5.8-verified-YYYYMMDD` só após sucesso
+- [ ] **P0 UE 5.8 — verificação local (adiada em 03/10/2026):** instalar a engine, compilar o módulo de `20_UNREAL_P0/`, executar o runbook completo (`P0_DEMO_RUNBOOK.md`: 2 clientes, convite, mutação, save/restart, journal) e registrar as evidências exigidas pelo pacote (versão UE, OS, hardware, config de build, resultado, hash do vídeo) — tag `P0-UE5.8-verified-YYYYMMDD` só após sucesso. Checklist exato de retomada: `REINO-Unreal/CONTINUIDADE.md` (a máquina atual tem GPU SM4.0 e 7,7 GB de RAM, abaixo dos requisitos da engine; instalador do launcher já verificado em `instaladores/`)
 
 Sequência nos docs `06` e `13` (Sprints 0–4 / M0–M6):
 

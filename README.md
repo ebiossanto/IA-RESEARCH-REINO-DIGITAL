@@ -91,3 +91,4 @@ com aquisição ou desenvolvimento conjunto como alternativas, e investimento ap
 ## Protótipo executável (código)
 
 - `20_UNREAL_P0/` — protótipo **P0 para Unreal Engine 5.8** (C++), primeira camada de prova executável: Realm persistente acima do jogo, papéis owner/visitor com capabilities escopadas, replicação autoritativa, snapshot `USaveGame`, journal append-only, scripts host/client e testes do núcleo independente de engine (`REINO DIGITAL P0 core tests: PASS`). Status: *source-complete*, **ainda não compilado na UE 5.8** — ver `20_UNREAL_P0/Docs/P0_RELEASE_STATUS.md`.
+- **Repositório de continuidade Unreal:** https://github.com/ebiossanto/REINO-Unreal (**privado**) — cópia revisada de toda a documentação (sem menções a Valve) + protótipo `20_UNREAL_P0` + `CONTINUIDADE.md` com o checklist exato de retomada quando a engine for instalada.

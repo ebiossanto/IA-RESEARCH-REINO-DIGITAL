@@ -7,3 +7,7 @@
 /20_UNREAL_P0/DerivedDataCache/
 /20_UNREAL_P0/.vs/
 *.sln
+
+# Instaladores locais (download verified, nao versionados)
+/instaladores/
+/REINO-Unreal/

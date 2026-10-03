@@ -172,4 +172,21 @@
 
 ---
 
-*Próxima entrada: instalação da UE 5.8, compilação do P0 e execução do runbook (2 clientes, save/restart, journal).*
+## 2026-10-03 — Sessão 11: instalação da UE 5.8 adiada + repositório `REINO-Unreal`
+
+**Contexto:** pedido de instalação local da Unreal Engine para dar continuidade ao P0 e, em seguida, decisão do autor de adiar a instalação e organizar o projeto para retomada futura no GitHub.
+
+**Entregáveis:**
+
+- avaliação técnica do ambiente local vs. requisitos da UE 5.8 (registrada em `REINO-Unreal/CONTINUIDADE.md`): GPU ATI Radeon HD 2400 XT (SM4.0 / DX10 — a engine exige SM5 / DX11+), 7,7 GB de RAM, Intel i5-3470, Windows 10 build 19045, C: 26 GB / E: 190 GB livres, Visual Studio ausente; velocidade de download medida em ~276 KB/s;
+- instalador do Epic Games Launcher (251 MB) baixado e **verificado por SHA-256** contra o manifesto oficial do winget (`D55D7971…BC60337`), preservado em `instaladores/` (ignorado pelo git) para a retomada — **instalação não executada, por decisão do autor**;
+- nova cópia revisada de **toda a documentação** (docs 00–19 + ADENDO + README) e do protótipo `20_UNREAL_P0`, **sem qualquer menção a Valve/Steam** (verificação final: zero ocorrências); arquivos 08, 10, 12, 14 e 15 renomeados para remover o nome do parceiro e frases afetadas pelas substituições revisadas manualmente; manifesto SHA-256 do doc 18 recalculado (22 arquivos);
+- novo arquivo `CONTINUIDADE.md` com estado, motivos do adiamento e checklist exato de retomada (launcher → VS2022 → UE 5.8 em `E:\` → compilação → runbook → evidências → tag `P0-UE5.8-verified-YYYYMMDD`);
+- repositório privado criado e publicado: **https://github.com/ebiossanto/REINO-Unreal** (commit `2cf34b3`, 57 arquivos);
+- `README.md`, doc 17 (linha de repositórios), `.gitignore` (`instaladores/`, `REINO-Unreal/`) e este diário atualizados; manifesto SHA-256 recalculado.
+
+**Observações:** a versão **integral** da documentação (com a estratégia comercial original citando a Valve) permanece neste repositório privado; o `REINO-Unreal` é a cópia revisada para o trabalho de engenharia. A instalação da engine fica como pendência humana registrada no doc 17.
+
+---
+
+*Próxima entrada: retomada futura — instalação da UE 5.8, compilação do P0 e execução do runbook (2 clientes, save/restart, journal), conforme o checklist de `REINO-Unreal/CONTINUIDADE.md`.*
